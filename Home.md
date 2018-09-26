@@ -56,14 +56,14 @@ A period `.` is used as a prefix to denote a fragment definition. Fragments may 
 used within terminal symbol definitions to inline syntactic entities. Unlike names
 of terminal symbols, fragment names are not tokens.
 
-Example: `.Digit := `'0' .. '9' ;`
+Example: `.Digit := '0' .. '9' ;`
 
 ##### Non-Semantic Symbols
 
 An asterisk `*` is used as a prefix to denote a non-semantic symbol definition,
 such as pragmas and comments.
 
-Example: `*Comment := `'/*' ( AnyChar | Newline )* '*/' ;`
+Example: `*Comment := '/*' ( AnyChar | Newline )* '*/' ;`
 
 ##### Alternatives
 
