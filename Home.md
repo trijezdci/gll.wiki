@@ -38,7 +38,7 @@ A double-period `..` is used between digit or character literals to denote a ran
 
 Example: `'0' .. '9'`
 
-##### Name Definition
+##### Rule Definition
 
 The definition symbol `:=` is used between a name of a production rule and its body.
 
