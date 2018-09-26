@@ -32,6 +32,12 @@ Literals are enclosed in single or double quotes.
 
 Examples: `'foo'`, `"bar"`
 
+##### Literal Ranges
+
+A double-period `..` is used between digit or character literals to denote a range.
+
+Example: `'0' .. '9'`
+
 ##### Name Definition
 
 The definition symbol `:=` is used between a name of a production rule and its body.
