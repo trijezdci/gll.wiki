@@ -106,4 +106,10 @@ Examples:
 
 `foo := bar baz, bam | boo ;`
 
+##### Comments
+
+Opening delimiter `/*` is used to start a comment and closing delimiter `*/` is used to terminate it.
+
+Example: `/* this is a comment */`
+
 [END OF FILE]
