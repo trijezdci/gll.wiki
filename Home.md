@@ -30,7 +30,7 @@ Example: `foobar`
 
 Literals are enclosed in single or double quotes.
 
-Examples: 'foo', "bar"
+Examples: `'foo'`, `"bar"`
 
 ##### Name Definition
 
